@@ -1,1 +1,1 @@
-Welcome to the katai_ekomi wiki!
+Integrate your Ekomi Product reviews, with your Magento Product Reviews and provide your customers with up-to-date product reviews.
